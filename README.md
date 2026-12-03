@@ -37,10 +37,6 @@ npm run build
 npm run preview
 ```
 
-## Updating Portfolio Content
-
-Edit [`src/data/portfolio.ts`](src/data/portfolio.ts) directly — the top of the file documents how to update identity info, add projects, or modify skills, education, and achievements without touching any UI or 3D components.
-
 ## License
 
 MIT © [K A Mohammed Ziyan](https://github.com/ziyan113)
